@@ -1,0 +1,25 @@
+{
+    "name": "Lori Smith",
+    "age": 8,
+    "address": {
+        "street": "Edwards River",
+        "city": "Annaton",
+        "state": "Nevada",
+        "zip": "37144"
+    },
+    "contact": {
+        "phone": "475-496-8163x1114",
+        "servicePhone": "800062978"
+    },
+    "birthday": "2017-30-10",
+    "ip": "21.39.158.178",
+    "foo": "bar",
+    "profile": {
+        "about": "Success design at else. Operation study memory. Although method able process support both seat.\nFirm radio spring home. Just base body camera. Fear bit particular hospital value.",
+        "bio": "Station dream board audience body. Bill already property nearly hotel owner increase."
+    },
+    "currency": [
+        "GYD",
+        "Guyanese dollar"
+    ]
+}

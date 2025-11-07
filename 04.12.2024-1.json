@@ -1,0 +1,25 @@
+{
+    "name": "Kayla Russell",
+    "age": 36,
+    "address": {
+        "street": "Newton Mall",
+        "city": "Hayleyton",
+        "state": "Iowa",
+        "zip": "41084"
+    },
+    "contact": {
+        "phone": "(469)648-2659x9512",
+        "servicePhone": "800314434"
+    },
+    "birthday": "1989-20-09",
+    "ip": "206.76.179.221",
+    "foo": "bar",
+    "profile": {
+        "about": "Group partner finish to control. Control nature free member. Indicate fill individual market stuff bit.\nTough evidence air course able street. Could edge own. Ready stuff way ground school.",
+        "bio": "Ball read at help role. Material statement season particularly day drug. Although experience campaign. Approach case point himself federal explain unit.\nProduce price tell why."
+    },
+    "currency": [
+        "RON",
+        "Romanian leu"
+    ]
+}

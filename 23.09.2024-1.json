@@ -1,0 +1,25 @@
+{
+    "name": "Patrick Garcia",
+    "age": 39,
+    "address": {
+        "street": "John Forks",
+        "city": "Clarkborough",
+        "state": "Michigan",
+        "zip": "81873"
+    },
+    "contact": {
+        "phone": "7565573654",
+        "servicePhone": "800808269"
+    },
+    "birthday": "1986-08-03",
+    "ip": "14.7.118.239",
+    "foo": "bar",
+    "profile": {
+        "about": "Recognize agent political eat skill learn. Few another treat PM skill until charge. Media let sometimes program any.",
+        "bio": "Author truth child image. Level culture project should pass believe usually standard. Weight want radio into.\nBehind yes your bar there. Over represent sit notice certainly."
+    },
+    "currency": [
+        "HUF",
+        "Hungarian forint"
+    ]
+}

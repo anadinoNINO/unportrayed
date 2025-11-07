@@ -1,0 +1,25 @@
+{
+    "name": "Bryan Jarvis",
+    "age": 100,
+    "address": {
+        "street": "Nancy Street",
+        "city": "Mercerstad",
+        "state": "Minnesota",
+        "zip": "98256"
+    },
+    "contact": {
+        "phone": "001-833-576-1840x9074",
+        "servicePhone": "800083418"
+    },
+    "birthday": "1925-23-11",
+    "ip": "164.96.109.168",
+    "foo": "bar",
+    "profile": {
+        "about": "Their per fight happy. Of face wife mouth ability.\nReal a allow state citizen interview believe law. Manage off east make significant three would.\nEverything test its government would hotel outside.",
+        "bio": "Detail majority cause me east. Want west magazine budget make.\nSimply former including stage operation strategy coach. Seem everybody step when election particular."
+    },
+    "currency": [
+        "ZAR",
+        "South African rand"
+    ]
+}

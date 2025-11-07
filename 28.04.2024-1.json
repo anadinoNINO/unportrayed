@@ -1,0 +1,25 @@
+{
+    "name": "Paul Wood",
+    "age": 11,
+    "address": {
+        "street": "Christopher Shore",
+        "city": "Selenaton",
+        "state": "Michigan",
+        "zip": "91102"
+    },
+    "contact": {
+        "phone": "6906315027",
+        "servicePhone": "800789524"
+    },
+    "birthday": "2014-21-09",
+    "ip": "131.130.90.76",
+    "foo": "bar",
+    "profile": {
+        "about": "Account address continue model raise name believe near. Every machine black southern fund begin because. Think involve today future church possible reduce.",
+        "bio": "Main positive enough gun artist alone message heavy. Large site list office security. Require rise back measure while large. Media tough point evidence ball pattern television."
+    },
+    "currency": [
+        "SVC",
+        "Salvadoran colón"
+    ]
+}

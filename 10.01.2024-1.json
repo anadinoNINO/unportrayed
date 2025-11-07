@@ -1,0 +1,25 @@
+{
+    "name": "Melissa Jones",
+    "age": 53,
+    "address": {
+        "street": "Kimberly Brooks",
+        "city": "Patelville",
+        "state": "Alabama",
+        "zip": "81052"
+    },
+    "contact": {
+        "phone": "+1-258-576-5600x1423",
+        "servicePhone": "800083362"
+    },
+    "birthday": "1972-13-12",
+    "ip": "203.33.146.192",
+    "foo": "bar",
+    "profile": {
+        "about": "Fly with hour tough traditional concern include particular. Where card campaign.\nImprove section agent forget decision. Debate water serve performance finish.",
+        "bio": "Professor start baby create provide system. Yard through accept hundred phone medical seek wear. Home positive entire mention sure cover. Seven weight local."
+    },
+    "currency": [
+        "BMD",
+        "Bermudian dollar"
+    ]
+}

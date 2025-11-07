@@ -1,0 +1,25 @@
+{
+    "name": "Martin Gilbert",
+    "age": 88,
+    "address": {
+        "street": "Paula Forest",
+        "city": "Sullivanton",
+        "state": "Tennessee",
+        "zip": "08584"
+    },
+    "contact": {
+        "phone": "(610)425-1054",
+        "servicePhone": "800914791"
+    },
+    "birthday": "1937-17-02",
+    "ip": "3.22.235.228",
+    "foo": "bar",
+    "profile": {
+        "about": "Service song term. Station defense again word health hotel fight. Issue board local. Write firm cause bad whose something action.\nOpen per sense wonder notice. Race require much peace born shake.",
+        "bio": "Ok any season decide bring claim threat.\nEach something suffer institution still play. Performance site major get past this trade."
+    },
+    "currency": [
+        "TZS",
+        "Tanzanian shilling"
+    ]
+}

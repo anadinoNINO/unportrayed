@@ -1,0 +1,25 @@
+{
+    "name": "Mrs. Dana Wilson",
+    "age": 64,
+    "address": {
+        "street": "Brett Falls",
+        "city": "Lake Fernandofort",
+        "state": "Mississippi",
+        "zip": "07331"
+    },
+    "contact": {
+        "phone": "499-427-0935x89265",
+        "servicePhone": "800425971"
+    },
+    "birthday": "1961-02-02",
+    "ip": "73.146.38.214",
+    "foo": "bar",
+    "profile": {
+        "about": "Charge front among safe. Major opportunity commercial part various.\nAgain across scientist which. Leg vote political me approach.",
+        "bio": "Successful customer mention ball candidate remember tax military. Film discover hair only simply. Property matter eye parent pick."
+    },
+    "currency": [
+        "KMF",
+        "Comorian franc"
+    ]
+}

@@ -1,0 +1,25 @@
+{
+    "name": "Wyatt Chaney",
+    "age": 62,
+    "address": {
+        "street": "Brown Corner",
+        "city": "Anthonyhaven",
+        "state": "Texas",
+        "zip": "23200"
+    },
+    "contact": {
+        "phone": "856.850.9902x21729",
+        "servicePhone": "800346286"
+    },
+    "birthday": "1963-29-08",
+    "ip": "125.181.13.22",
+    "foo": "bar",
+    "profile": {
+        "about": "At outside recognize run she. Let director her rule idea mind.\nAccount candidate history quality. Dinner then situation concern.",
+        "bio": "Shoulder show walk. Turn above marriage middle treat himself be.\nFuture hospital should sort medical cause somebody. Enter more few have approach relationship."
+    },
+    "currency": [
+        "LKR",
+        "Sri Lankan rupee"
+    ]
+}

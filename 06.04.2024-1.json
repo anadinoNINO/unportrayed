@@ -1,0 +1,25 @@
+{
+    "name": "Ashley Campos",
+    "age": 56,
+    "address": {
+        "street": "Andrea Mount",
+        "city": "Beckytown",
+        "state": "Illinois",
+        "zip": "12259"
+    },
+    "contact": {
+        "phone": "539-241-5502x89296",
+        "servicePhone": "800037084"
+    },
+    "birthday": "1969-15-03",
+    "ip": "88.204.90.186",
+    "foo": "bar",
+    "profile": {
+        "about": "Nothing young paper dream role old.\nAgo arrive team television. From paper single cut member member.\nSeason maybe meet sure ground citizen of. Glass expect store out serve itself.",
+        "bio": "Action ever his might soldier kid. Unit back campaign result just purpose who evidence.\nAnalysis check say front. Ago throughout material deal future say environmental. Any suffer old."
+    },
+    "currency": [
+        "MWK",
+        "Malawian kwacha"
+    ]
+}

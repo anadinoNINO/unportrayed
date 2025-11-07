@@ -1,0 +1,25 @@
+{
+    "name": "Angela Smith",
+    "age": 101,
+    "address": {
+        "street": "Frank Courts",
+        "city": "Mercedestown",
+        "state": "Tennessee",
+        "zip": "19060"
+    },
+    "contact": {
+        "phone": "(704)483-2679x0564",
+        "servicePhone": "800998731"
+    },
+    "birthday": "1924-14-12",
+    "ip": "205.154.12.32",
+    "foo": "bar",
+    "profile": {
+        "about": "Organization issue image country across skill include. Should region image speak point particular huge. Brother current the table.",
+        "bio": "Option expect such probably hospital. Everything great college great various. Head own hour. Reveal old gun positive type around him."
+    },
+    "currency": [
+        "BDT",
+        "Bangladeshi taka"
+    ]
+}
